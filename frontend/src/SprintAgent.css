@@ -1,0 +1,23 @@
+.sprint-layout { display: grid; grid-template-columns: minmax(0, 1fr); gap: 14px; margin-bottom: 20px; }
+.sprint-layout .compact-sprint { padding: 14px 20px; text-align: left; }
+.compact-sprint summary { cursor: pointer; font-weight: 700; color: #5343be; font-size: 14px; }
+.compact-sprint form { grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); align-items: end; }
+.compact-sprint textarea { max-height: 55px; }
+.plan-editor, .sprint-digest, .plan-item { text-align: left; font-size: 13px; line-height: 1.6; overflow-wrap: anywhere; min-width: 0; }
+.plan-tag { background: #efecff; color: #5140be; border-radius: 18px; padding: 5px 12px; white-space: nowrap; }
+.plan-editor fieldset { border: none; padding: 0; min-width: 0; margin-inline: 0; }
+.plan-editor textarea, .plan-editor select, .plan-editor input { font-size: 13px; }
+.plan-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.plan-fields label { min-width: 0; }
+.plan-editor .documentation-day { margin-top: 15px; }
+.plan-editor p { white-space: pre-wrap; margin: 6px 0; }
+.plan-item { display: grid; gap: 10px; background: #f8f7ff; border-radius: 12px; border: 1px solid #e2def9; padding: 15px; margin: 0 0 8px; }
+.plan-item button { justify-self: start; }
+.update-form .check-line { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 13px; }
+.update-form .check-line input { width: 16px; height: 16px; flex-shrink: 0; accent-color: #6654df; }
+.sprint-digest { grid-column: 1/-1; margin-bottom: 20px; }
+.sprint-digest article { border-top: 1px solid #edecf5; padding: 12px 0; }
+.sprint-digest article p { margin: 4px 0; }
+.sprint-digest .issue-count, .plan-editor [role=alert] { color: #a63c17; }
+.sprint-digest select { color: #38384d; background: white; border-radius: 8px; padding: 5px; border: 1px solid #dddbea; }
+@media (max-width: 650px) { .plan-fields { grid-template-columns: minmax(0, 1fr); } }
